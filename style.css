@@ -1,0 +1,19 @@
+body { background-color: #f8f9fa; }
+.container { max-width: 960px; }
+.media-btn { font-weight: 500; }
+.news-item { cursor: pointer; }
+.card { transition: box-shadow 0.2s ease-in-out; }
+.card:hover { box-shadow: 0 .5rem 1rem rgba(0,0,0,.1); }
+#result-area pre {
+    white-space: pre-wrap;
+    background-color: #e9ecef;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+    font-size: 1rem;
+    line-height: 1.7;
+}
+.card-body img, .card-body video {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.25rem;
+}
